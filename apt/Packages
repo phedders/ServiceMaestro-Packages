@@ -1,14 +1,14 @@
 Package: service-maestro-cli
-Version: 0.3.0
+Version: 0.3.1
 Architecture: all
 Maintainer: Service Maestro <phedders@users.noreply.github.com>
 Installed-Size: 92
 Depends: python3 (>= 3.8)
-Filename: ./service-maestro-cli_0.3.0_all.deb
-Size: 15290
-MD5sum: b067d1ae8d53b38bb34dc04ac8d712f2
-SHA1: 722309870d3bd9e28f940392b88b02c9a2ab33d2
-SHA256: e52cdd6605ca8a70fdf9b50f6aa3462da60752370aad247cff3d05f753ef5d43
+Filename: ./service-maestro-cli_0.3.1_all.deb
+Size: 15298
+MD5sum: 9bcdf30f0e0ce905bafded1166b87817
+SHA1: 85518b0cc5cbae1bba5f21343ef01e2eaf611344
+SHA256: d07198e246af8bfde3921d0b97a3d6491bf087070dbdf28c56b4b11a61f616fd
 Section: utils
 Priority: optional
 Description: command-line client for Service Maestro
@@ -17,17 +17,17 @@ Description: command-line client for Service Maestro
  from a terminal. The client uses only the Python standard library.
 
 Package: service-maestro-server
-Version: 0.3.0
+Version: 0.3.1
 Architecture: amd64
 Maintainer: Service Maestro <phedders@users.noreply.github.com>
-Installed-Size: 223774
+Installed-Size: 223780
 Depends: adduser, ca-certificates, git, openssl, systemd
 Recommends: git-lfs, openssh-client
-Filename: ./service-maestro-server_0.3.0_amd64.deb
-Size: 50463220
-MD5sum: a0939a9dad20f35051a26c30d9923a2c
-SHA1: ce3b5a1925e92bae2f61527a6706a7ce6ab693f5
-SHA256: 1b8259b2d0b37f39deabf5f9de2668bcbcf4a552b653d38cfa2161495dfe92fd
+Filename: ./service-maestro-server_0.3.1_amd64.deb
+Size: 50464970
+MD5sum: 24608249e8b7ffa084c1584e8a3987a1
+SHA1: 207dcd7a7c67915e8a15bef854cd8599b7756dd5
+SHA256: 1f970af3b6fd09dccaecbefee0ae4ed8e984f55c3066a32e6643d613db24bb92
 Section: web
 Priority: optional
 Description: self-hosted church service presentation server
