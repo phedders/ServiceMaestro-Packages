@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 01 Dec 2026 00:34:41 +0000
+Date: Tue, 01 Dec 2026 11:58:01 +0000
 Label: Service Maestro
 Origin: Service Maestro
 Suite: stable
 MD5Sum:
- 89e9006f673f9bcc608b0daf09a3644a             1532 Packages
- bf9082beb5b2183a4f0ef136295beb15              846 Packages.gz
- 29618c934c012ed9225c40caf0d49d64              154 Release
+ 5ef3b5cc40d95814673c57b01f83fd96             1532 Packages
+ 30fdfc4fb46ffaf84eb99dcb910edea2              844 Packages.gz
+ 98b8893a65dfa5539806563bd9e451f8              154 Release
 SHA1:
- efedfb7e133fb04eb7438d229862da9341600f74             1532 Packages
- 1a7c950de8a2bd2a30ff6b8259d8d2125115b8f4              846 Packages.gz
- 8cb89373fe646d214bbdd2b8d19c78f43d818f62              154 Release
+ 95b383c2ac399abdccf0e6331db0367054eb87c5             1532 Packages
+ 24d7357239bb6abb82d7306e67388905bba8f9dd              844 Packages.gz
+ 04012ab61957a1d86476dae8db465e8b730cf9ac              154 Release
 SHA256:
- 27116227bcdd7a7e99b6749e36cbccc860d2d4f92fad1e0e498b20a4933f1615             1532 Packages
- 5a02e90abc2e2e12883e44c2e927a30fdaf32f9da319397571f571a168c22cf0              846 Packages.gz
- 099b118be22d9128339e2fbbaa6e270f015f10b76c49e0e908de4f47fd7d5d7b              154 Release
+ e5e96b9fd24f33703b2e59744ada280c796395dca33d7d16b965616c77647ce6             1532 Packages
+ c0b8957de372edf2fb3e03c01a265306199211b49c7b909a1a03cfd280059f96              844 Packages.gz
+ 978ac367cad12c9751b45637499d5eca59f60792cc22fa81f2c07938221139d4              154 Release
 SHA512:
- 925ccf08ddfcf725d8ed8b0855c2827c8886d9d375873caceb46f9b926a0e0ef6a5eb8dd7b86ab03c74f99c9681d51a755d3b667f84b61bb4e558a6ee64a09c9             1532 Packages
- abef77809f20f68fb6d3b0b3883e280a8594d9eccf1d2eb7b9b7a7daa59459b9746620d09aeb8f714a25f548c4d835b1256b101f9d9f60fe944c4843fb056285              846 Packages.gz
- 1fd6641c6aa82b0ba39568da665021c78cc06442a876e579d72e34f3568a87882273865b990ddb1461bb4c7aa3ed9b515d2f1b13a3c2175d4c0743f753e5e477              154 Release
+ 854edee094222ac82477e8c81e951a569216010728d9cc131591d2f9efe02485b3c0e9d8461ce13ae3cd55ccbb9d775e675d0fe45fa0e2013e50c2f969812735             1532 Packages
+ 925dff86aee9d0235c96c3cb8ca7c3fda978320c28957285439b8ee72286da373d845640625a1a3e14dc8941f882af7e5f79d856952ae6d1065fee898aa222ed              844 Packages.gz
+ 73636dbe28b516a7be34eb9724afb0c387d6693b10853d3f62d60d343c24b6d5f78f99930ea171956cff712c61cb20d66f77f4feff50c6e95d943def865826bd              154 Release
