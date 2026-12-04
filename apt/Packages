@@ -1,14 +1,14 @@
 Package: av-ws-bridge
-Version: 0.10.1
+Version: 0.10.2
 Architecture: amd64
 Maintainer: Service Maestro <phedders@users.noreply.github.com>
 Installed-Size: 9037
 Suggests: pipewire-bin, alsa-utils, bluez
-Filename: ./av-ws-bridge_0.10.1_amd64.deb
-Size: 3195566
-MD5sum: 89dd1abf3c651fa3c44b782dfd84d754
-SHA1: 9842430452cc94d59a5ae7fbf99198df3de94ba5
-SHA256: e685d9eb7213de4bdc072b7cbf9c46b69d8ab518b09261ff005d8ec0ae70511f
+Filename: ./av-ws-bridge_0.10.2_amd64.deb
+Size: 3195596
+MD5sum: 2b2e76b4b0148b3da3a525bbcf45440a
+SHA1: 38c84a538ef97969e8ebc8f7c69f915e3483ed17
+SHA256: 01977d8a4bc6fa2720cf204a865a6a678424d246ea3ace13765e56a5090ab384
 Section: sound
 Priority: optional
 Homepage: https://github.com/phedders/ServiceMaestro
@@ -18,16 +18,16 @@ Description: WebSocket and MIDI bridge for AV hardware
  Roland V-1HD, Behringer X32/M32 and generic MIDI foot pedals.
 
 Package: service-maestro-cli
-Version: 0.10.1
+Version: 0.10.2
 Architecture: all
 Maintainer: Service Maestro <phedders@users.noreply.github.com>
 Installed-Size: 92
 Depends: python3 (>= 3.8)
-Filename: ./service-maestro-cli_0.10.1_all.deb
+Filename: ./service-maestro-cli_0.10.2_all.deb
 Size: 15514
-MD5sum: 1b3e7af5b665060d135dad76c869b3cc
-SHA1: 34cafc2cd5a3693f2f180e0868e088f1e2f1def3
-SHA256: 37350ce0e93fae01a8d756a3d6206ed41ecf9aea91eeb40ef163c626775372b7
+MD5sum: 5724a69cb7bd97dde22183b25b0d1fee
+SHA1: 548832b8c29d24f579ad180867f32bb1d8461c25
+SHA256: b3c04eccfb7c3edbfce20c3d01bf446c35b91d33117c3dbbdd3651ec94b77331
 Section: utils
 Priority: optional
 Description: command-line client for Service Maestro
@@ -36,17 +36,17 @@ Description: command-line client for Service Maestro
  from a terminal. The client uses only the Python standard library.
 
 Package: service-maestro-server
-Version: 0.10.1
+Version: 0.10.2
 Architecture: amd64
 Maintainer: Service Maestro <phedders@users.noreply.github.com>
-Installed-Size: 225690
+Installed-Size: 225820
 Depends: adduser, ca-certificates, git, openssl, systemd
 Recommends: git-lfs, openssh-client
-Filename: ./service-maestro-server_0.10.1_amd64.deb
-Size: 50720976
-MD5sum: a9ef70afd692234d8d5085bbbea79ecf
-SHA1: f6a0fdd3a5125d62c09699e03e0e7327a5d871fd
-SHA256: b416f49c383e0ec956e44d768a9ff2ab1310f34cdbec532914596315727e6492
+Filename: ./service-maestro-server_0.10.2_amd64.deb
+Size: 50725182
+MD5sum: 0e7e83b686e54312ea6754c5089f818f
+SHA1: 9dbffab7b25899ac80556b29b2d7054140b5d421
+SHA256: 94966a1c3ff62ec6c5744651c038af641cc7c94198c16353bb4d93caed4d241d
 Section: web
 Priority: optional
 Description: self-hosted church service presentation server
